@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+button {
+  width: 100%;
+  height: clamp(55px, 12vw, 75px);
+  border-radius: 1rem;
+  border: 1px solid rgb(51 65 85);
+  background: rgb(30 41 59);
+  color: white;
+  font-size: clamp(1rem, 4vw, 1.4rem);
+  font-weight: 600;
+  transition:
+    transform 0.1s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+button:hover {
+  cursor: pointer;
+  background: rgb(51 65 85);
+  border-color: rgb(71 85 105);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+button:active {
+  transform: scale(0.94);
+}
+
+button.operator {
+  background: rgb(30 58 138);
+  border-color: rgb(37 99 235);
+  color: rgb(191 219 254);
+}
+
+button.operator:hover {
+  background: rgb(37 99 235);
+  color: white;
+}
+
+button.special {
+  background: rgb(51 65 85);
+  color: rgb(148 163 184);
+}
+
+button.special:hover {
+  background: rgb(71 85 105);
+  color: white;
+}
+
+button.equals {
+  background: rgb(22 163 74);
+  border-color: rgb(34 197 94);
+  color: white;
+}
+
+button.equals:hover {
+  background: rgb(34 197 94);
+  box-shadow:
+    0 8px 25px rgba(34, 197, 94, 0.25);
+}
+
+.calculator {
+  box-shadow:
+    0 25px 60px rgba(0, 0, 0, 0.5),
+    inset 0 1px 0 rgba(255, 255, 255, 0.03);
+}
+
+.display-container {
+  min-width: 0;
+}
+
+.display {
+  min-width: 0;
+  scrollbar-width: thin;
+}
+
+@media (max-width: 380px) {
+  .calculator {
+    padding: 0.8rem;
+  }
+
+  button {
+    height: 55px;
+    border-radius: 0.8rem;
+  }
+}
